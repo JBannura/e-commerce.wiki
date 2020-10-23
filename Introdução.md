@@ -1,5 +1,7 @@
 Introdução
 
+![alt text](https://github.com/JBannura/e-commerce/blob/main/images/logical_view.jpg)
+
 Com o intuito de realizar um trabalho da faculdade de engenharia de software, criamos um e-commerce capaz de registrar pedidos em diferentes empresas de venda digital. As empresas escolhidas foram Magazine Luiza, Amazon e Americanas; cada uma com produtos específicos de seu comércio. Após a realização do trabalho, coletamos o máximo de informações possíveis de serem analisadas e às sintetizamos neste documento.
 
 Propósito
