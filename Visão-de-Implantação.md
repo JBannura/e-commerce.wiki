@@ -1,1 +1,1 @@
-Bla
+![alt text](https://github.com/JBannura/e-commerce/blob/main/images/logical_view.jpg)
