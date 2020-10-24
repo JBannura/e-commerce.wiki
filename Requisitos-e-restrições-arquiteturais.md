@@ -4,4 +4,6 @@ Nossa arquitetura favorece a manutenção no sentido de que é muito fácil adic
 
 Padrão arquitetural: MVC
 
+![alt text](https://github.com/JBannura/e-commerce/blob/main/images/requisitos.jpg)
+
 
