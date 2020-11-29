@@ -17,3 +17,5 @@ US07: Como usuário, gostaria de gerar relatórios sobre minhas compras;
 US08: Como usuário, gostaria de ser capaz de ordenar meus relatórios por preço ou por e-commerce escolhido;
 
 US09: Como usuário, gostaria de ser capaz de editar minha conta;  
+
+US10: Como usuário, gostaria de receber notificações a respeito dos estados dos meus pedidos;
