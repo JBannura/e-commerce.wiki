@@ -19,3 +19,5 @@ US08: Como usuário, gostaria de ser capaz de ordenar meus relatórios por preç
 US09: Como usuário, gostaria de ser capaz de editar minha conta;  
 
 US10: Como usuário, gostaria de receber notificações a respeito dos estados dos meus pedidos;
+
+US11: Como administrador, gostaria de ser capaz de alterar o estado dos pedidos dos clientes. 
