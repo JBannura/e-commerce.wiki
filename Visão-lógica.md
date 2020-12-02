@@ -6,4 +6,4 @@ Overview
 
 A comunicação entre as entidades do sistema se dá de forma bem simples devido ao design escolhido pelo grupo para realizar o projeto; o sistema constitui de uma aplicação web que se comunica com o usuário e com o banco alternadamente para trazer informações relevantes.
 
-![alt text](https://github.com/JBannura/e-commerce/blob/main/images/logical_view.jpg)
+![alt text](https://github.com/JBannura/e-commerce/blob/main/images/VisãoLógica)
